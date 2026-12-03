@@ -7,6 +7,10 @@ alsa-lib (1.2.15.3-1deepin9) unstable; urgency=medium
   * fix(cve): CVE-2026-96674 (medium) - topology: fix uint32_t overflow
     in control decoder size checks   Upstream: https://github.com/alsa-
     project/alsa-lib/commit/f8253a68baf9a5f57cdff1cd178920d13e5beb2b
+  * fix(cve): CVE-2026-96675 (medium) - pcm: replace multi plugin
+    binding asserts with -EINVAL checks   Upstream:
+    https://github.com/alsa-project/alsa-
+    lib/commit/81c4a89eb445f8e991ca80ab55b5649530c0aacd
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 09 Oct 2026 03:16:06 +0800
 
